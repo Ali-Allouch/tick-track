@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "TickTrack",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Professional countdown timer for your goals and deadlines.",
   "icons": {
     "16": "favicon/favicon-16x16.png",
